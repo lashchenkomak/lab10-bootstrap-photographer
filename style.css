@@ -1,0 +1,109 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.95), rgba(40, 40, 40, 0.85)), url("https://picsum.photos/id/250/1600/1000");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-card {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.carousel-photo {
+    height: 650px;
+    object-fit: cover;
+    filter: brightness(0.75);
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 16px;
+    padding: 18px 24px;
+}
+
+.feature-box {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-6px);
+    border-color: #ffc107;
+}
+
+.price-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(255, 193, 7, 0.15);
+}
+
+.contact-form {
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.form-control,
+.form-select {
+    background-color: #1f1f1f;
+    border-color: #444444;
+    color: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+}
+
+.form-control::placeholder {
+    color: #aaaaaa;
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+@media (max-width: 768px) {
+    .carousel-photo {
+        height: 420px;
+    }
+
+    .hero-section .display-3 {
+        font-size: 2.6rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-photo {
+        height: 320px;
+    }
+
+    .hero-section .display-3 {
+        font-size: 2.2rem;
+    }
+}
